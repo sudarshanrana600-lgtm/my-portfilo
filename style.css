@@ -57,7 +57,7 @@ nav a.active {
 }
 
 section {
-    min-height: auto;
+    min-height: 90vh;
     padding: 8rem 9% 4rem;
 }
 .home {
@@ -66,7 +66,6 @@ section {
     justify-content: center;
     gap: 8rem;
 }
-/* Profile Image */
 .home-img img {
 width: 350px;
 height: 480px;
@@ -163,6 +162,33 @@ footer {
     font-size: 1.5rem;
     background: #151010;
 }
+.Certificate img {
+    width: 350px;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.Certificate img:hover {
+    transform: scale(1.05);
+}
+.Cv img {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+    margin: 2rem auto;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.Cv img:hover {
+    transform: scale(1.02);
+}
+
 @media (max-width: 900px) {
     html {
         font-size: 55%;
