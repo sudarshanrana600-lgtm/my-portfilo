@@ -14,7 +14,7 @@ body {
     width: 100%;
     min-height: 100vh;
     overflow-x: hidden;
-    background: #1F51FF;
+    background: #5e6da4;
     color: #ffffff;
 }
 header {
@@ -23,7 +23,7 @@ header {
     left: 0;
     width: 100%;
     padding: 2rem 9%;
-    background: #0a0606;
+    background: #b19e9e;
     display: flex;
     justify-content: space-between;
     align-items: center;
