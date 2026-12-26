@@ -57,8 +57,8 @@ nav a.active {
 }
 
 section {
-    min-height: 100vh;
-    padding: 12rem 9% 5rem;
+    min-height: auto;
+    padding: 8rem 9% 4rem;
 }
 .home {
     display: flex;
