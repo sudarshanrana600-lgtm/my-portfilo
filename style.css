@@ -14,8 +14,8 @@ body {
     width: 100%;
     min-height: 100vh;
     overflow-x: hidden;
-    background: #5e6da4;
-    color: #ffffff;
+    background: #0a0606;
+    color: #fff;
 }
 header {
     position: fixed;
@@ -23,7 +23,7 @@ header {
     left: 0;
     width: 100%;
     padding: 2rem 9%;
-    background: #b19e9e;
+    background: #1E293B;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -31,7 +31,7 @@ header {
 }
 .logo {
     font-size: 3rem;
-    color: #ffffff;
+    color: #acb8d0;
     font-weight: 800;
     transition: 0.3s ease;
 }
