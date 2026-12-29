@@ -189,25 +189,3 @@ footer {
     transform: scale(1.02);
 }
 
-@media (max-width: 900px) {
-    html {
-        font-size: 55%;
-    }
-    header {
-        padding: 2rem 5%;
-    }
-    nav a {
-        margin-left: 2rem;
-    }
-    .home {
-        flex-direction: column;
-        text-align: center;
-        gap: 4rem;
-    }
-    .home-img img {
-        width: 60vw;
-    }
-    .home-content h1 {
-        font-size: 4rem;
-    }
-}
