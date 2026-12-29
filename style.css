@@ -188,4 +188,260 @@ footer {
 .Cv img:hover {
     transform: scale(1.02);
 }
+*/chatgpt*/
+/* ==========================================
+   RESPONSIVE DESIGN
+   Existing design remains unchanged
+========================================== */
 
+/* Large tablets and small laptops */
+@media screen and (max-width: 1024px) {
+
+    header {
+        padding: 2rem 4%;
+    }
+
+    section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .home {
+        gap: 4rem;
+    }
+
+    .home-img img {
+        width: 300px;
+        height: 420px;
+    }
+
+    nav a {
+        margin-left: 2rem;
+    }
+}
+
+
+/* Tablets and mobile devices */
+@media screen and (max-width: 768px) {
+
+    /* Header */
+    header {
+        padding: 1.5rem 3%;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+    }
+
+    .logo {
+        font-size: 2.5rem;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem 1.5rem;
+        width: 100%;
+    }
+
+    nav a {
+        font-size: 1.5rem;
+        margin-left: 0;
+    }
+
+    /* All sections */
+    section {
+        min-height: auto;
+        padding: 5rem 5% 4rem;
+        scroll-margin-top: 11rem;
+    }
+
+    /* Home */
+    .home {
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        gap: 3rem;
+        padding-top: 15rem;
+    }
+
+    .home-img img {
+        width: min(75vw, 320px);
+        height: auto;
+        aspect-ratio: 350 / 480;
+        object-fit: cover;
+    }
+
+    .home-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .home-content h1 {
+        font-size: 3.8rem;
+    }
+
+    .home-content h3 {
+        font-size: 2.2rem;
+    }
+
+    .home-content p {
+        font-size: 1.6rem;
+    }
+
+    /* Section headings */
+    #about h2,
+    #skills h2,
+    #projects h2,
+    #Cv h2,
+    #Certificate h2,
+    #contact h2 {
+        font-size: 3.2rem;
+    }
+
+    /* Section paragraphs */
+    #about p,
+    #projects p,
+    #contact p {
+        font-size: 1.6rem;
+    }
+
+    /* Lists */
+    #skills li,
+    #projects li,
+    #contact li,
+    #Cv li,
+    #Certificate li {
+        font-size: 1.6rem;
+    }
+
+    /* Certificates */
+    .Certificate img {
+        width: min(100%, 350px);
+        height: auto;
+    }
+
+    /* CV */
+    .Cv img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+
+/* Small mobile screens */
+@media screen and (max-width: 480px) {
+
+    header {
+        padding: 1.2rem 2rem;
+    }
+
+    .logo {
+        font-size: 2.2rem;
+    }
+
+    nav {
+        gap: 1rem 1.2rem;
+    }
+
+    nav a {
+        font-size: 1.4rem;
+        padding-bottom: 0.3rem;
+    }
+
+    section {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+
+    .home {
+        padding-top: 14rem;
+        gap: 2.5rem;
+    }
+
+    .home-img img {
+        width: min(85%, 280px);
+    }
+
+    .home-content h1 {
+        font-size: 3.2rem;
+        line-height: 1.3;
+    }
+
+    .home-content h3 {
+        font-size: 2rem;
+    }
+
+    .home-content p {
+        font-size: 1.5rem;
+        line-height: 1.7;
+    }
+
+    .btn {
+        font-size: 1.5rem;
+        padding: 1rem 2.2rem;
+    }
+
+    #about h2,
+    #skills h2,
+    #projects h2,
+    #Cv h2,
+    #Certificate h2,
+    #contact h2 {
+        font-size: 2.8rem;
+    }
+
+    #about p,
+    #projects p,
+    #contact p {
+        font-size: 1.5rem;
+    }
+
+    #skills li,
+    #projects li,
+    #contact li,
+    #Cv li,
+    #Certificate li {
+        font-size: 1.5rem;
+    }
+
+    footer {
+        font-size: 1.3rem;
+    }
+}
+
+
+/* Extra small screens */
+@media screen and (max-width: 360px) {
+
+    .logo {
+        font-size: 2rem;
+    }
+
+    nav a {
+        font-size: 1.3rem;
+    }
+
+    .home-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .home-content h3 {
+        font-size: 1.8rem;
+    }
+
+    .home-img img {
+        width: 90%;
+    }
+}
+
+
+/* Prevent images and content overflowing */
+img {
+    max-width: 100%;
+}
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
